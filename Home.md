@@ -10,6 +10,8 @@ Também tem toda a parte administrativa nele: usuários, perfil, histórico, tem
 
 Screenshots do Android: https://docs.google.com/document/d/133TtFQO0hF-MlcwiNoqJwCeNF22azH3Nrtz2gHX4ygc/pub
 
+Screenshot do Site no Appengine: https://docs.google.com/document/d/1Q8tnB8g7WJIXEnhK9nU9Fi2fchOEnzTioIpV7p0CSOM/edit?usp=sharing
+
 Ele é pensado para ser genérico, baseado em templates.
 
 Por enquanto o código genérico ainda está misturado com o código específico para o sistema, mas com um pouco de trabalho pode ser usado para outras finalidades.
