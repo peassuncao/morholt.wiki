@@ -14,4 +14,4 @@ Por enquanto o código genérico ainda está misturado com o código específico
 
 Ainda não foi internacionalizado. O código foi feito em inglês.
 
-O site do Instituto Sítio do Físico pode ser acessado em: [ositiodofisico.appspot.com](ositiodofisico.appspot.com)
+O site do Instituto Sítio do Físico pode ser acessado em: [https://ositiodofisico.appspot.com](ositiodofisico.appspot.com)
