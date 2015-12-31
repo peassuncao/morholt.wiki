@@ -1,6 +1,6 @@
 ### ## Bem vindo ao Morholt!
 
-Esse sistema nasceu para atender o Instituto Sítio do Físico, uma entidade de endosso de material arqueológico,
+Esse sistema nasceu para atender ao Instituto Sítio do Físico, uma entidade de endosso de material arqueológico,
 pela [FAPEMA](fapema.br).
 
 Ele captura dados pelo Android e envia para um servidor Appengine(GAE), onde os exibe os dados.
