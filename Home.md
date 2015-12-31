@@ -1,0 +1,17 @@
+### ## Bem vindo ao Morholt!
+
+Esse sistema nasceu para atender o Instituto Sítio do Físico, uma entidade de endosso de material arqueológico,
+pela [FAPEMA](fapema.br).
+
+Ele captura dados pelo Android e envia para um servidor Appengine(GAE), onde os exibe os dados.
+
+É um CRUD, Wizard, de Android para Appengine. Ele pretende ser um GIS, por enquanto já exibe os dados em Google Maps.
+Também tem toda a parte administrativa nele: usuários, perfil, histórico, templates, alocação.
+
+Ele é pensado para ser genérico, baseado em templates.
+
+Por enquanto o código genérico ainda está misturado com o código específico para o sistema, mas com um pouco de trabalho pode ser usado para outras finalidades.
+
+Ainda não foi internacionalizado. O código foi feito em inglês.
+
+O site do Instituto Sítio do Físico pode ser acessado em: [ositiodofisico.appspot.com](ositiodofisico.appspot.com)
