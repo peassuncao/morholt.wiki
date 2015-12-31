@@ -1,1 +1,1 @@
-![Morholt!](https://picasaweb.google.com/lh/photo/x3WxBa6xgilRckgefp38PtMTjNZETYmyPJy0liipFm0?feat=directlink)
+Morholt é um gigante histórico, a idéia é que nós subamos nos ombros dos gigantes e continuemos com a ciência!
