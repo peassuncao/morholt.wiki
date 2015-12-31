@@ -3,7 +3,7 @@
 Esse sistema nasceu para atender ao Instituto Sítio do Físico, uma entidade de endosso de material arqueológico,
 pela [FAPEMA](fapema.br).
 
-Ele captura dados pelo Android e envia para um servidor Appengine(GAE), onde os exibe os dados.
+Ele captura dados pelo Android e envia para um servidor Appengine(GAE), onde exibe os dados.
 
 É um CRUD, Wizard, de Android para Appengine. Ele pretende ser um GIS, por enquanto já exibe os dados em Google Maps.
 Também tem toda a parte administrativa nele: usuários, perfil, histórico, templates, alocação.
